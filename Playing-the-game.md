@@ -1,0 +1,2 @@
+# How to use Dice Game
+To use Dice Game, type a number. The output will a random number from one to six. That is it! You can edit the code to do whatever you want, and I could merge your code into the main branch! I want this game to become as big as it can be.
